@@ -95,7 +95,7 @@ function ProjectGroup({
       </h3>
       <StaggerGroup className="grid gap-6 md:grid-cols-2">
         {items.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard key={project.github || project.title} project={project} />
         ))}
       </StaggerGroup>
     </div>
