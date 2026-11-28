@@ -51,7 +51,10 @@ export function Skills() {
         <SectionHeading index={t.skills.index} title={t.skills.title} />
         <StaggerGroup className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4" stagger={0.1}>
           {t.skills.groups.map((group, gi) => {
-            const accent = gi % 2 === 0 ? "primary" : "accent"
+            // The first group (SAP) is featured as a wide card; the remaining
+            // groups keep their original alternating colours.
+            const featured = gi === 0
+            const accent = (featured ? gi : gi - 1) % 2 === 0 ? "primary" : "accent"
             const accentColor = accent === "primary" ? "text-primary" : "text-accent"
             const chipHover =
               accent === "primary"
@@ -62,7 +65,9 @@ export function Skills() {
             const unrated = group.items.filter((item) => !(item in proficiency))
 
             return (
-              <StaggerItem key={group.category}>
+              // Keyed by position, not by the translated category name, so the
+              // cards are not remounted (and hidden) when the language changes.
+              <StaggerItem key={gi} className={featured ? "sm:col-span-2 lg:col-span-4" : undefined}>
                 <HoverLift>
                   <div className="h-full rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/30 hover:glow-border">
                     <h3 className={`font-mono text-xs uppercase tracking-widest ${accentColor}`}>
