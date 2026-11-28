@@ -3,7 +3,7 @@
 import type { ComponentType } from "react"
 import { SectionHeading } from "@/components/section-heading"
 import { StaggerGroup, StaggerItem, HoverLift } from "@/components/motion"
-import { Database, ExternalLink, FolderOpen, ShieldCheck } from "lucide-react"
+import { Database, ExternalLink, ShieldCheck } from "lucide-react"
 import { GithubIcon } from "@/components/brand-icons"
 import { GlowCardBorder } from "@/components/glow-card"
 import { useLanguage } from "@/lib/i18n"
@@ -121,12 +121,6 @@ export function Projects() {
             label={t.projects.sapLabel}
             icon={Database}
             items={t.projects.sapItems}
-          />
-          <ProjectGroup
-            id="projects-other"
-            label={t.projects.otherLabel}
-            icon={FolderOpen}
-            items={t.projects.otherItems}
           />
         </div>
       </div>
