@@ -16,9 +16,9 @@ const plexSans = IBM_Plex_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Juan Gabriel Santiago — Cybersecurity & Cloud Specialist',
+  title: 'Juan Gabriel Santiago — SAP ABAP Cloud Developer & Cybersecurity',
   description:
-    'Portfolio of Juan Gabriel Santiago, Junior Cybersecurity & Cloud Specialist. Certifications, skills, projects, and hands-on security labs.',
+    'Portfolio of Juan Gabriel Santiago, SAP ABAP Cloud developer with a cybersecurity background. SAP and security certifications, projects, and hands-on labs.',
   generator: 'v0.app',
   icons: {
     icon: [
