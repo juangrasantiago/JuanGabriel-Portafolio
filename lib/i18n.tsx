@@ -20,7 +20,7 @@ export const translations = {
     },
     hero: {
       badge: "Ready to work",
-      role: "Junior Cybersecurity | Web Developer | Cloud",
+      role: "SAP ABAP Cloud Developer | Cybersecurity",
       bio: "I secure systems and build resilient cloud infrastructure. Focused on threat analysis, vulnerability assessment, and Azure cloud security — turning hands-on lab work into real-world defense.",
       viewProjects: "Projects",
       getInTouch: "Get in touch",
@@ -203,7 +203,7 @@ export const translations = {
     },
     hero: {
       badge: "Listo para Demostrar",
-      role: "Junior en Ciberseguridad | Desarrollador Web | Cloud",
+      role: "Desarrollador SAP ABAP Cloud | Ciberseguridad",
       bio: "Aseguro sistemas y construyo infraestructura cloud resiliente. Enfocado en análisis de amenazas, evaluación de vulnerabilidades y seguridad en Azure — convirtiendo el trabajo práctico de laboratorio en defensa del mundo real.",
       viewProjects: "Proyectos",
       getInTouch: "Contáctame",
