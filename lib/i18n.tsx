@@ -120,6 +120,7 @@ export const translations = {
       index: "03",
       title: "Skills & Tooling",
       groups: [
+        { category: "SAP", items: ["ABAP Cloud", "ABAP OO", "RAP", "SAP BTP", "SAP CAP", "Integration Suite", "Joule Studio", "Eclipse ADT"] },
         { category: "Languages", items: ["Python", "JavaScript", "SQL", "HTML", "CSS"] },
         { category: "Cloud & Systems", items: ["Azure", "Linux", "Docker"] },
         { category: "Security Tools", items: ["Nmap", "Wireshark", "Burp Suite", "Mestasploit", "John the Ripper"] },
@@ -328,6 +329,7 @@ export const translations = {
       index: "03",
       title: "Habilidades y herramientas",
       groups: [
+        { category: "SAP", items: ["ABAP Cloud", "ABAP OO", "RAP", "SAP BTP", "SAP CAP", "Integration Suite", "Joule Studio", "Eclipse ADT"] },
         { category: "Lenguajes", items: ["Python", "JavaScript", "SQL", "HTML", "CSS",] },
         { category: "Cloud y sistemas", items: ["Azure", "Linux", "Docker"] },
         { category: "Herramientas de seguridad", items: ["Nmap", "Wireshark", "Burp Suite", "Mestasploit", "John the Ripper"] },
