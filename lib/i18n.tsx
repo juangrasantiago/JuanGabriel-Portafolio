@@ -104,6 +104,17 @@ export const translations = {
     projects: {
       index: "04",
       title: "Projects",
+      securityLabel: "Cybersecurity",
+      sapLabel: "SAP ABAP Cloud",
+      sapItems: [
+        {
+          title: "AEROFLOTA — Fleet & Maintenance Management",
+          desc: "Fleet and aircraft maintenance management application built with ABAP Cloud and object-oriented programming. It models passenger and cargo aircraft through inheritance, tracks flight hours, inspections and operating costs, logs workshop interventions and validates registration numbers. Includes unit and integration tests, a technical report and a traceability matrix.",
+          tags: ["SAP ABAP Cloud", "ABAP OO", "ADT", "ABAP Unit"],
+          github: "https://github.com/juangrasantiago/AEROFLOTA-ABAP-CLOUD",
+          demo: ""
+        },
+      ],
       items: [
         {
           title: "JGScan",
@@ -276,6 +287,17 @@ export const translations = {
     projects: {
       index: "04",
       title: "Proyectos",
+      securityLabel: "Ciberseguridad",
+      sapLabel: "SAP ABAP Cloud",
+      sapItems: [
+        {
+          title: "AEROFLOTA — Gestión de flota y mantenimiento",
+          desc: "Aplicación de gestión de flota y mantenimiento de aeronaves desarrollada en ABAP Cloud con programación orientada a objetos. Modela aviones de pasajeros y de carga mediante herencia, controla horas de vuelo, revisiones y costes operativos, registra intervenciones de taller y valida matrículas. Incluye pruebas individuales y de integración, memoria técnica y matriz de trazabilidad.",
+          tags: ["SAP ABAP Cloud", "ABAP OO", "ADT", "ABAP Unit"],
+          github: "https://github.com/juangrasantiago/AEROFLOTA-ABAP-CLOUD",
+          demo: ""
+        },
+      ],
       items: [
         {
           title: "JGScan",
