@@ -21,18 +21,18 @@ export const translations = {
     hero: {
       badge: "Ready to work",
       role: "SAP ABAP Cloud Developer | Cybersecurity",
-      bio: "I secure systems and build resilient cloud infrastructure. Focused on threat analysis, vulnerability assessment, and Azure cloud security — turning hands-on lab work into real-world defense.",
+      bio: "Developer with a background in Web Application Development and a specialization in Cybersecurity, expanding my profile in the SAP ecosystem with ABAP Cloud and SAP BTP through Experis Academy. I'm looking to join an SAP team where I can keep growing, and I'm also open to cybersecurity roles (pentesting and security analysis), where I continue to train. I bring adaptability, problem-solving and a solid security foundation.",
       viewProjects: "Projects",
       getInTouch: "Get in touch",
     },
     about: {
       index: "01",
       title: "About Me",
-      p1: "I'm an IT technician with recent specialization in cybersecurity and cloud computing. I'm passionate about protecting systems and understanding the mindset of attackers. My career began with a curiosity about how networks work and soon evolved into a focus on their security.",
-      p2a: "I hold the",
+      p1: "I'm a developer with a background in Web Application Development and a specialization in Cybersecurity, currently expanding my profile in the SAP ecosystem through Experis Academy, with hands-on training in ABAP Cloud and SAP BTP. I'm passionate about protecting systems and understanding the mindset of attackers. My career began with a curiosity about how networks work and soon evolved into a focus on their security.",
+      p2a: "I hold three SAP certifications (ABAP Cloud, Integration Developer and Joule Studio Developer), as well as the",
       p2b: "and",
-      p2c: "certifications, I dedicate my time to developing practical skills through home labs and personal projects, as well as capturing packets, analyzing web applications, and strengthening Linux environments.",
-      p3: "I am eager to receive an opportunity to join a team where I can grow in this world of new technologies, contribute to a solid security posture, and continue learning every day.",
+      p2c: " certifications. I dedicate my time to developing practical skills through home labs and personal projects, capturing packets, analyzing web applications, and strengthening Linux environments.",
+      p3: "I'm looking to join an SAP team where I can keep growing, and I'm also open to cybersecurity roles (pentesting and security analysis), where I continue to train. I'm eager to contribute to a solid security posture and keep learning every day.",
       highlights: [
         {
           title: "Security First",
@@ -53,6 +53,31 @@ export const translations = {
       title: "Certifications",
       verified: "Verified",
       viewCertificate: "View Certificate",
+      sapLabel: "SAP",
+      otherLabel: "Cybersecurity, Cloud & Networking",
+      sapItems: [
+        {
+          code: "ABAP Cloud (Beta)",
+          name: "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
+          issuer: "SAP",
+          desc: "Verifies core ABAP principles, data modeling, object-oriented design and application development with the RAP programming model.",
+          url: "https://www.credly.com/badges/09334caa-835d-4fbd-8340-4f8d1190e62b/public_url"
+        },
+        {
+          code: "Joule Studio",
+          name: "SAP Certified - Joule Studio Developer",
+          issuer: "SAP",
+          desc: "Validates the core knowledge of the Joule Studio Developer profile: AI-assisted development on SAP Business Technology Platform.",
+          url: "https://www.credly.com/badges/718c5538-41e4-4263-9a2c-9e3a4ac21d71/public_url"
+        },
+        {
+          code: "Integration Developer",
+          name: "SAP Certified - Integration Developer",
+          issuer: "SAP",
+          desc: "Validates the core knowledge of the SAP Integration Developer profile, focused on business data integration with SAP Integration Suite.",
+          url: "https://www.credly.com/badges/9b8bdae3-87ef-4009-ba80-18a919cca33e/public_url"
+        },
+      ],
       items: [
         {
           code: "AZ-900",
@@ -204,18 +229,18 @@ export const translations = {
     hero: {
       badge: "Listo para Demostrar",
       role: "Desarrollador SAP ABAP Cloud | Ciberseguridad",
-      bio: "Aseguro sistemas y construyo infraestructura cloud resiliente. Enfocado en análisis de amenazas, evaluación de vulnerabilidades y seguridad en Azure — convirtiendo el trabajo práctico de laboratorio en defensa del mundo real.",
+      bio: "Desarrollador con formación en Desarrollo de Aplicaciones Web y especialización en Ciberseguridad, ampliando mi perfil en el ecosistema SAP con ABAP Cloud y SAP BTP a través de Experis Academy. Busco incorporarme a un equipo SAP donde seguir creciendo, y también estoy abierto a oportunidades en ciberseguridad (pentesting y análisis), donde sigo formándome. Aporto capacidad de aprendizaje, adaptación y resolución de problemas, con una base sólida en seguridad.",
       viewProjects: "Proyectos",
       getInTouch: "Contáctame",
     },
     about: {
       index: "01",
       title: "Sobre mí",
-      p1: "Soy Técnico IT con reciente especialización en ciberseguridad y conocimientos en cloud. Con pasión por proteger sistemas y entender cómo piensan los atacantes. Mi camino empezó con la curiosidad por cómo funcionan las redes y pronto se convirtió en un enfoque por asegurarlas.",
-      p2a: "Tengo las certificaciones",
+      p1: "Soy desarrollador con formación en Desarrollo de Aplicaciones Web y especialización en Ciberseguridad, y actualmente amplío mi perfil en el ecosistema SAP a través de Experis Academy, con formación práctica en ABAP Cloud y SAP BTP. Con pasión por proteger sistemas y entender cómo piensan los atacantes. Mi camino empezó con la curiosidad por cómo funcionan las redes y pronto se convirtió en un enfoque por asegurarlas.",
+      p2a: "Tengo tres certificaciones SAP (ABAP Cloud, Integration Developer y Joule Studio Developer), además de las certificaciones",
       p2b: "y",
-      p2c: ", y dedico mi tiempo a desarrollar habilidades prácticas mediante laboratorios caseros y proyectos personales, como también capturando paquetes, analizando aplicaciones web y fortaleciendo entornos Linux.",
-      p3: "Tengo muchas ganas de recibir una oportunidad de un equipo donde pueda crecer en este mundo de las nuevas técnologias, contribuir a una postura de seguridad sólida y seguir aprendiendo cada día.",
+      p2c: ". Dedico mi tiempo a desarrollar habilidades prácticas mediante laboratorios caseros y proyectos personales, capturando paquetes, analizando aplicaciones web y fortaleciendo entornos Linux.",
+      p3: "Busco incorporarme a un equipo SAP donde seguir creciendo, y también estoy abierto a oportunidades en ciberseguridad (pentesting y análisis), donde sigo formándome. Quiero contribuir a una postura de seguridad sólida y seguir aprendiendo cada día.",
       highlights: [
         {
           title: "Seguridad primero",
@@ -236,6 +261,31 @@ export const translations = {
       title: "Certificaciones",
       verified: "Verificada",
       viewCertificate: "Ver certificado",
+      sapLabel: "SAP",
+      otherLabel: "Ciberseguridad, Cloud y Redes",
+      sapItems: [
+        {
+          code: "ABAP Cloud (Beta)",
+          name: "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
+          issuer: "SAP",
+          desc: "Acredita los principios básicos de ABAP, el modelado de datos, el diseño orientado a objetos y el desarrollo de aplicaciones con el modelo RAP.",
+          url: "https://www.credly.com/badges/09334caa-835d-4fbd-8340-4f8d1190e62b/public_url"
+        },
+        {
+          code: "Joule Studio",
+          name: "SAP Certified - Joule Studio Developer",
+          issuer: "SAP",
+          desc: "Valida el conocimiento fundamental del perfil Joule Studio Developer: desarrollo asistido por IA sobre SAP Business Technology Platform.",
+          url: "https://www.credly.com/badges/718c5538-41e4-4263-9a2c-9e3a4ac21d71/public_url"
+        },
+        {
+          code: "Integration Developer",
+          name: "SAP Certified - Integration Developer",
+          issuer: "SAP",
+          desc: "Valida el conocimiento fundamental del perfil de desarrollador de integración de SAP, centrado en la integración de datos entre sistemas con SAP Integration Suite.",
+          url: "https://www.credly.com/badges/9b8bdae3-87ef-4009-ba80-18a919cca33e/public_url"
+        },
+      ],
       items: [
         {
           code: "AZ-900",
