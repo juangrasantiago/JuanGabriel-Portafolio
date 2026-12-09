@@ -54,7 +54,7 @@ export const translations = {
       verified: "Verified",
       viewCertificate: "View Certificate",
       sapLabel: "SAP",
-      otherLabel: "Cybersecurity, Cloud & Networking",
+      otherLabel: "Cloud, Data, Cybersecurity & Networking",
       sapItems: [
         {
           code: "Business AI Platform Admin",
@@ -277,7 +277,7 @@ export const translations = {
       verified: "Verificada",
       viewCertificate: "Ver certificado",
       sapLabel: "SAP",
-      otherLabel: "Ciberseguridad, Cloud y Redes",
+      otherLabel: "Cloud, Datos, Ciberseguridad y Redes",
       sapItems: [
         {
           code: "Business AI Platform Admin",
