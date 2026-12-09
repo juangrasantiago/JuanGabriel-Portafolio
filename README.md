@@ -45,12 +45,14 @@ Las certificaciones se pueden verificar en Credly.
 
 | Certificación | Credencial |
 | --- | --- |
+| SAP Certified - SAP Business AI Platform Administrator | [Ver en Credly](https://www.credly.com/badges/e60a53e8-7ee3-43b7-922a-eb1f36be1f3d/public_url) |
 | SAP Certified - Backend Developer - ABAP Cloud (Beta Version) | [Ver en Credly](https://www.credly.com/badges/09334caa-835d-4fbd-8340-4f8d1190e62b/public_url) |
 | SAP Certified - Joule Studio Developer | [Ver en Credly](https://www.credly.com/badges/718c5538-41e4-4263-9a2c-9e3a4ac21d71/public_url) |
 | SAP Certified - Integration Developer | [Ver en Credly](https://www.credly.com/badges/9b8bdae3-87ef-4009-ba80-18a919cca33e/public_url) |
 
-### Ciberseguridad, Cloud y Redes
+### Cloud, Datos, Ciberseguridad y Redes
 
+* **[Microsoft Certified: SQL AI Developer Associate (DP-800)](https://learn.microsoft.com/api/credentials/share/es-es/JuanGraSantiago-9953/80CE328954E917E8?sharingId=34D4067DDEA4C53F):** diseño y desarrollo de soluciones de bases de datos con IA sobre las plataformas SQL de Microsoft (SQL Server, Azure SQL y Microsoft Fabric).
 * **Microsoft Azure Fundamentals (AZ-900):** fundamentos de Cloud Computing, servicios Azure, gobernanza, costes y arquitectura.
 * **Microsoft Security, Compliance & Identity Fundamentals (SC-900):** conceptos de seguridad, identidad, cumplimiento normativo y protección en entornos Microsoft.
 * **NDG Linux Essentials** (Cisco Networking Academy / NDG): fundamentos de Linux, línea de comandos y permisos de archivos.

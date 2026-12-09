@@ -29,9 +29,9 @@ export const translations = {
       index: "01",
       title: "About Me",
       p1: "I'm a developer with a background in Web Application Development and a specialization in Cybersecurity, currently expanding my profile in the SAP ecosystem through Experis Academy, with hands-on training in ABAP Cloud and SAP BTP. I'm passionate about protecting systems and understanding the mindset of attackers. My career began with a curiosity about how networks work and soon evolved into a focus on their security.",
-      p2a: "I hold three SAP certifications (ABAP Cloud, Integration Developer and Joule Studio Developer), as well as the",
+      p2a: "I hold four SAP certifications (ABAP Cloud, Integration Developer, Joule Studio Developer and Business AI Platform Administrator), as well as the",
       p2b: "and",
-      p2c: " certifications. I dedicate my time to developing practical skills through home labs and personal projects, capturing packets, analyzing web applications, and strengthening Linux environments.",
+      p2c: " certifications and Microsoft's SQL AI Developer Associate. I dedicate my time to developing practical skills through home labs and personal projects, capturing packets, analyzing web applications, and strengthening Linux environments.",
       p3: "I'm looking to join an SAP team where I can keep growing, and I'm also open to cybersecurity roles (pentesting and security analysis), where I continue to train. I'm eager to contribute to a solid security posture and keep learning every day.",
       highlights: [
         {
@@ -54,8 +54,15 @@ export const translations = {
       verified: "Verified",
       viewCertificate: "View Certificate",
       sapLabel: "SAP",
-      otherLabel: "Cybersecurity, Cloud & Networking",
+      otherLabel: "Cloud, Data, Cybersecurity & Networking",
       sapItems: [
+        {
+          code: "Business AI Platform Admin",
+          name: "SAP Certified - SAP Business AI Platform Administrator",
+          issuer: "SAP",
+          desc: "Assesses the candidate's ability to manage and administer SAP BTP environments.",
+          url: "https://www.credly.com/badges/e60a53e8-7ee3-43b7-922a-eb1f36be1f3d/public_url"
+        },
         {
           code: "ABAP Cloud (Beta)",
           name: "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
@@ -79,6 +86,13 @@ export const translations = {
         },
       ],
       items: [
+        {
+          code: "DP-800",
+          name: "Microsoft Certified: SQL AI Developer Associate",
+          issuer: "Microsoft",
+          desc: "Validates expertise in designing and developing AI-enabled database solutions across Microsoft SQL platforms (SQL Server, Azure SQL and SQL databases in Microsoft Fabric).",
+          url: "https://learn.microsoft.com/api/credentials/share/es-es/JuanGraSantiago-9953/80CE328954E917E8?sharingId=34D4067DDEA4C53F"
+        },
         {
           code: "AZ-900",
           name: "Microsoft Azure Fundamentals",
@@ -238,9 +252,9 @@ export const translations = {
       index: "01",
       title: "Sobre mí",
       p1: "Soy desarrollador con formación en Desarrollo de Aplicaciones Web y especialización en Ciberseguridad, y actualmente amplío mi perfil en el ecosistema SAP a través de Experis Academy, con formación práctica en ABAP Cloud y SAP BTP. Con pasión por proteger sistemas y entender cómo piensan los atacantes. Mi camino empezó con la curiosidad por cómo funcionan las redes y pronto se convirtió en un enfoque por asegurarlas.",
-      p2a: "Tengo tres certificaciones SAP (ABAP Cloud, Integration Developer y Joule Studio Developer), además de las certificaciones",
+      p2a: "Tengo cuatro certificaciones SAP (ABAP Cloud, Integration Developer, Joule Studio Developer y Business AI Platform Administrator), además de las certificaciones",
       p2b: "y",
-      p2c: ". Dedico mi tiempo a desarrollar habilidades prácticas mediante laboratorios caseros y proyectos personales, capturando paquetes, analizando aplicaciones web y fortaleciendo entornos Linux.",
+      p2c: ", y la de Microsoft SQL AI Developer Associate. Dedico mi tiempo a desarrollar habilidades prácticas mediante laboratorios caseros y proyectos personales, capturando paquetes, analizando aplicaciones web y fortaleciendo entornos Linux.",
       p3: "Busco incorporarme a un equipo SAP donde seguir creciendo, y también estoy abierto a oportunidades en ciberseguridad (pentesting y análisis), donde sigo formándome. Quiero contribuir a una postura de seguridad sólida y seguir aprendiendo cada día.",
       highlights: [
         {
@@ -263,8 +277,15 @@ export const translations = {
       verified: "Verificada",
       viewCertificate: "Ver certificado",
       sapLabel: "SAP",
-      otherLabel: "Ciberseguridad, Cloud y Redes",
+      otherLabel: "Cloud, Datos, Ciberseguridad y Redes",
       sapItems: [
+        {
+          code: "Business AI Platform Admin",
+          name: "SAP Certified - SAP Business AI Platform Administrator",
+          issuer: "SAP",
+          desc: "Evalúa la capacidad del candidato para gestionar y administrar entornos de SAP BTP.",
+          url: "https://www.credly.com/badges/e60a53e8-7ee3-43b7-922a-eb1f36be1f3d/public_url"
+        },
         {
           code: "ABAP Cloud (Beta)",
           name: "SAP Certified - Backend Developer - ABAP Cloud (Beta Version)",
@@ -288,6 +309,13 @@ export const translations = {
         },
       ],
       items: [
+        {
+          code: "DP-800",
+          name: "Microsoft Certified: SQL AI Developer Associate",
+          issuer: "Microsoft",
+          desc: "Valida la experiencia en diseño y desarrollo de soluciones de bases de datos con IA sobre las plataformas SQL de Microsoft (SQL Server, Azure SQL y bases de datos SQL en Microsoft Fabric).",
+          url: "https://learn.microsoft.com/api/credentials/share/es-es/JuanGraSantiago-9953/80CE328954E917E8?sharingId=34D4067DDEA4C53F"
+        },
         {
           code: "AZ-900",
           name: "Microsoft Azure Fundamentals",
